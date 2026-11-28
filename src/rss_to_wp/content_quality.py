@@ -64,7 +64,15 @@ _SOURCE_HOLDS = {
 def source_hold_problem(url: str) -> Optional[str]:
     parsed = urlparse(url or "")
     hostname = (parsed.hostname or "").lower().removeprefix("www.")
-    return _SOURCE_HOLDS.get((hostname, parsed.path.rstrip("/").lower()))
+    path = parsed.path.rstrip("/").lower()
+    # Hail State distributes its coach video, game notes and full recap as
+    # separate RSS items. Use the recap for standalone game reporting.
+    if hostname == "hailstate.com" and re.fullmatch(
+        r"/news/\d{4}/\d{1,2}/\d{1,2}/(?:mens-|womens-)?basketball-"
+        r"(?:postgame-notes-|watch-[a-z0-9-]+-postgame-presser-)[a-z0-9-]+", path
+    ):
+        return "companion_to_basketball_recap"
+    return _SOURCE_HOLDS.get((hostname, path))
 
 
 _SET_SCORE = r"(?<![\d.])(\d{2})\s*[-–—]\s*(\d{2})(?!\d)"

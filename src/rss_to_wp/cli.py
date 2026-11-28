@@ -301,6 +301,10 @@ def process_feed(
                 skipped += 1
                 continue
 
+            if problem := source_hold_problem(get_entry_link(entry)):
+                logger.info("entry_source_held", title=get_entry_title(entry)[:50], reason=problem)
+                skipped += 1
+                continue
             if attempted >= feed_config.max_per_run:
                 break
             attempted += 1

@@ -9,6 +9,14 @@ import requests
 from rss_to_wp import cli
 from rss_to_wp.config import FeedConfig
 from rss_to_wp.content_quality import article_problem, content_problem, source_hold_problem, source_problem
+
+
+def test_hailstate_basketball_uses_full_recap_over_game_notes_and_presser():
+    base = "https://hailstate.com/news/2026/11/27/mens-basketball-"
+    assert source_hold_problem(base + "watch-coach-jans-postgame-presser-vs-penn-state")
+    assert source_hold_problem(base + "postgame-notes-mississippi-state-vs-penn-state?feed=1")
+    assert source_hold_problem(base + "msu-falls-to-penn-state-in-battle-4-atlantis-finale") is None
+    assert source_hold_problem(base + "coach-jans-previews-sec-season") is None
 from rss_to_wp.feeds import parser
 from rss_to_wp.rewriter.openai_client import OpenAIRewriter
 
