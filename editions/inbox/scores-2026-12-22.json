@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "edition": "scores",
+  "date": "2026-12-22",
+  "verified_at": "2026-12-23T19:22:48.537672+00:00",
+  "publish": true,
+  "checked_sports": [
+    "basketball",
+    "soccer",
+    "football",
+    "volleyball"
+  ],
+  "games": [
+    {
+      "sport": "basketball",
+      "division": "boys",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-22",
+      "away": "Thrasher",
+      "home": "Walnut",
+      "status": "final",
+      "home_score": 97,
+      "away_score": 51,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/game/thrasher-booneville-vs-walnut/12-22-2026/?c=8738a748-a669-4613-b882-1addc6087a26",
+        "excerpt": "thrasher vs walnut | basketball | 12/22/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball thrasher boys varsity basketball @ walnut thrasher 2-12 t rebels 51 final 97 walnut 8-8 wildcats thras",
+        "date_excerpt": "12/22/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "girls",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-22",
+      "away": "Thrasher",
+      "home": "Walnut",
+      "status": "final",
+      "home_score": 57,
+      "away_score": 7,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/girls/game/thrasher-booneville-vs-walnut/12-22-2026/?c=601e1038-4416-4601-9a86-ac1404901b54",
+        "excerpt": "thrasher vs walnut | basketball | 12/22/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball mississippi high school basketball thrasher girls varsity basketball @ walnut thrasher 1-13 t rebels 7 final 57 walnut 13-5 wildcats thra",
+        "date_excerpt": "12/22/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "boys",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-22",
+      "away": "Ripley",
+      "home": "Corinth",
+      "status": "final",
+      "home_score": 63,
+      "away_score": 67,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/game/corinth-vs-ripley/12-22-2026/?c=1c7268ab-dd78-4637-99b3-21fc33276514",
+        "excerpt": "ripley vs corinth | basketball | 12/22/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball ripley boys varsity basketball @ corinth ripley 11-2 tigers 67 final 63 corinth 5-5 warriors ripl",
+        "date_excerpt": "12/22/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "boys",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-22",
+      "away": "Pine Grove",
+      "home": "Belmont",
+      "status": "final",
+      "home_score": 49,
+      "away_score": 44,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/game/belmont-vs-pine-grove-ripley/12-22-2026/?c=4e9e5b9d-e5cd-460f-b7f9-6c294f7d9116",
+        "excerpt": "pine grove vs belmont | basketball | 12/22/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball pine grove boys varsity basketball @ belmont pine grove 10-3 panthers 44 final 49 belmont 5-8 cardinals pin",
+        "date_excerpt": "12/22/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "boys",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-22",
+      "away": "New Albany",
+      "home": "Red Bay",
+      "status": "final",
+      "home_score": 56,
+      "away_score": 77,
+      "evidence": {
+        "url": "https://www.maxpreps.com/inter-state/basketball/game/new-albany-ms-vs-red-bay-al/12-22-2026/?c=9fda9bbe-819d-4393-b694-8ff12ddfab2a",
+        "excerpt": "new albany vs red bay | basketball | 12/22/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball alabama high school basketball new albany boys varsity basketball @ red bay new albany 10-2 bulldogs 77 final 56 red bay 6-7 tigers new al",
+        "date_excerpt": "12/22/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "girls",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-22",
+      "away": "Brandon",
+      "home": "Columbus",
+      "status": "final",
+      "home_score": 41,
+      "away_score": 46,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/girls/game/brandon-vs-columbus/12-22-2026/?c=d486d45b-caeb-472e-ac6f-004dad98fc01",
+        "excerpt": "brandon vs columbus | basketball | 12/22/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball mississippi high school basketball brandon girls varsity basketball @ columbus brandon 12-3 bulldogs 46 final 41 columbus 4-7 falcons bran",
+        "date_excerpt": "12/22/2026"
+      }
+    }
+  ],
+  "related_links": [],
+  "article": {
+    "reviewed": true,
+    "headline": "Mississippi basketball scores | Wilbanks scores 32 in Walnut sweep, Ripley edges Corinth",
+    "headline_fact_ids": [
+      "game-0",
+      "game-1",
+      "game-2",
+      "wilbanks"
+    ],
+    "facts": [
+      {
+        "id": "record-0",
+        "kind": "record",
+        "claim": "Thrasher 2-12, Walnut 8-8 following this game.",
+        "game_indexes": [
+          0
+        ],
+        "as_of_date": "2026-12-22",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/game/thrasher-booneville-vs-walnut/12-22-2026/?c=8738a748-a669-4613-b882-1addc6087a26",
+          "excerpt": "high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball thrasher boys varsity basketball @ walnut thrasher 2-12 t rebels 51 final 97 walnut 8-8 wildcats thrash",
+          "subjects": [
+            "Thrasher",
+            "Walnut"
+          ]
+        }
+      },
+      {
+        "id": "record-1",
+        "kind": "record",
+        "claim": "Thrasher 1-13, Walnut 13-5 following this game.",
+        "game_indexes": [
+          1
+        ],
+        "as_of_date": "2026-12-22",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/girls/game/thrasher-booneville-vs-walnut/12-22-2026/?c=601e1038-4416-4601-9a86-ac1404901b54",
+          "excerpt": "high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball mississippi high school basketball thrasher girls varsity basketball @ walnut thrasher 1-13 t rebels 7 final 57 walnut 13-5 wildcats thras",
+          "subjects": [
+            "Thrasher",
+            "Walnut"
+          ]
+        }
+      },
+      {
+        "id": "record-2",
+        "kind": "record",
+        "claim": "Ripley 11-2, Corinth 5-5 following this game.",
+        "game_indexes": [
+          2
+        ],
+        "as_of_date": "2026-12-22",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/game/corinth-vs-ripley/12-22-2026/?c=1c7268ab-dd78-4637-99b3-21fc33276514",
+          "excerpt": "high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball ripley boys varsity basketball @ corinth ripley 11-2 tigers 67 final 63 corinth 5-5 warriors riple",
+          "subjects": [
+            "Ripley",
+            "Corinth"
+          ]
+        }
+      },
+      {
+        "id": "record-3",
+        "kind": "record",
+        "claim": "Pine Grove 10-3, Belmont 5-8 following this game.",
+        "game_indexes": [
+          3
+        ],
+        "as_of_date": "2026-12-22",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/game/belmont-vs-pine-grove-ripley/12-22-2026/?c=4e9e5b9d-e5cd-460f-b7f9-6c294f7d9116",
+          "excerpt": "high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball pine grove boys varsity basketball @ belmont pine grove 10-3 panthers 44 final 49 belmont 5-8 cardinals pine",
+          "subjects": [
+            "Pine Grove",
+            "Belmont"
+          ]
+        }
+      },
+      {
+        "id": "record-4",
+        "kind": "record",
+        "claim": "New Albany 10-2, Red Bay 6-7 following this game.",
+        "game_indexes": [
+          4
+        ],
+        "as_of_date": "2026-12-22",
+        "evidence": {
+          "url": "https://www.maxpreps.com/inter-state/basketball/game/new-albany-ms-vs-red-bay-al/12-22-2026/?c=9fda9bbe-819d-4393-b694-8ff12ddfab2a",
+          "excerpt": "high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball alabama high school basketball new albany boys varsity basketball @ red bay new albany 10-2 bulldogs 77 final 56 red bay 6-7 tigers new alb",
+          "subjects": [
+            "New Albany",
+            "Red Bay"
+          ]
+        }
+      },
+      {
+        "id": "record-5",
+        "kind": "record",
+        "claim": "Brandon 12-3, Columbus 4-7 following this game.",
+        "game_indexes": [
+          5
+        ],
+        "as_of_date": "2026-12-22",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/girls/game/brandon-vs-columbus/12-22-2026/?c=d486d45b-caeb-472e-ac6f-004dad98fc01",
+          "excerpt": "high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball mississippi high school basketball brandon girls varsity basketball @ columbus brandon 12-3 bulldogs 46 final 41 columbus 4-7 falcons brand",
+          "subjects": [
+            "Brandon",
+            "Columbus"
+          ]
+        }
+      },
+      {
+        "id": "wilbanks",
+        "kind": "result",
+        "claim": "Logan Wilbanks of Walnut had 32 points and 7 assists with 1 turnover.",
+        "game_indexes": [
+          0
+        ],
+        "as_of_date": "2026-12-22",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/game/thrasher-booneville-vs-walnut/12-22-2026/?c=8738a748-a669-4613-b882-1addc6087a26",
+          "excerpt": "top performers points l. wilbanks #3 g, sg 32 pts rebounds w. bryant #12 g 10 tot 5 off 5 def assists l. wilbanks #3 g, sg 7 ast 1 to player of the game wildcats congratulations to #3 logan wilbanks for being selected the walnut basketball player of the game.",
+          "subjects": [
+            "Logan Wilbanks",
+            "Walnut"
+          ]
+        }
+      },
+      {
+        "id": "quarters",
+        "kind": "result",
+        "claim": "Walnut scored 30, 23, 20 and 24 by quarter. Thrasher scored 8, 15, 12 and 16.",
+        "game_indexes": [
+          0
+        ],
+        "as_of_date": "2026-12-22",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/game/thrasher-booneville-vs-walnut/12-22-2026/?c=8738a748-a669-4613-b882-1addc6087a26",
+          "excerpt": "boxscore q1 q2 q3 q4 final t thrasher 8 15 12 16 51 walnut 30 23 20 24 97 final score provided",
+          "subjects": [
+            "Walnut",
+            "Thrasher"
+          ]
+        }
+      }
+    ],
+    "html": "<p data-facts=\"game-0 game-1 wilbanks\">Logan Wilbanks scored 32 points and handed out seven assists as Walnut beat Thrasher 97–51 in boys basketball Tuesday. The Wildcats won both games of the Dec. 22 doubleheader. Walnut’s girls beat Thrasher 57–7.</p>\n<p data-facts=\"game-0 quarters\">Walnut’s boys scored more in the first quarter than Thrasher did in the entire first half. The Wildcats led 30–8 after one period, then outscored the Rebels 23–15 in the second.</p>\n<p data-facts=\"game-0 record-0 quarters wilbanks\">The Wildcats scored 20 in the third and 24 in the fourth to finish the night at 8–8. Wilbanks had one turnover to go with his seven assists, according to the MaxPreps game report. Thrasher fell to 2–12.</p>\n<h2 data-facts=\"game-2 game-3 game-4\">Ripley edges Corinth, Belmont beats Pine Grove</h2>\n<p data-facts=\"game-2 record-2 game-4 record-4\">Ripley and New Albany both finished Tuesday with two losses on the season. Ripley won 67–63 at Corinth to improve to 11–2. The loss left Corinth at 5–5. New Albany beat Alabama’s Red Bay 77–56 to reach 10–2.</p>\n<p data-facts=\"game-3 record-3\">Belmont kept Pine Grove to 44 points in a 49–44 win. The Cardinals improved to 5–8, while the Panthers fell to 10–3.</p>\n<h2 data-facts=\"game-1 game-5\">Walnut and Brandon pick up girls wins</h2>\n<p data-facts=\"game-1 game-5 record-1 record-5\">Walnut’s girls improved to 13–5 and Thrasher fell to 1–13. In a closer finish, Brandon beat Columbus 46–41. The Bulldogs are 12–3, and the Falcons dropped to 4–7.</p>"
+  }
+}
