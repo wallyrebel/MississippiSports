@@ -1,0 +1,318 @@
+{
+  "version": 1,
+  "edition": "scores",
+  "date": "2026-12-23",
+  "verified_at": "2026-12-24T19:38:07.473083+00:00",
+  "publish": true,
+  "checked_sports": [
+    "basketball",
+    "soccer",
+    "football",
+    "volleyball"
+  ],
+  "games": [
+    {
+      "sport": "basketball",
+      "division": "boys",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-23",
+      "away": "Gentry",
+      "home": "Humphreys County",
+      "status": "final",
+      "home_score": 50,
+      "away_score": 52,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/game/gentry-indianola-vs-humphreys-county-belzoni/12-23-2026/?c=a446ddde-db5f-4bd5-85af-b2c460aa8b25",
+        "excerpt": "gentry vs humphreys county | basketball | 12/23/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball gentry boys varsity basketball @ humphreys county gentry 13-3 rams 52 final 50 humphreys county 7-4 h co",
+        "date_excerpt": "12/23/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "girls",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-23",
+      "away": "Gentry",
+      "home": "Humphreys County",
+      "status": "final",
+      "home_score": 10,
+      "away_score": 36,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/girls/game/gentry-indianola-vs-humphreys-county-belzoni/12-23-2026/?c=b88b3d38-3732-4e9c-9548-e42a228bfb9f",
+        "excerpt": "gentry vs humphreys county | basketball | 12/23/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball mississippi high school basketball gentry girls varsity basketball @ humphreys county gentry 9-8 rams 36 final 10 humphreys county 0-11 h c",
+        "date_excerpt": "12/23/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "boys",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-23",
+      "away": "South Delta",
+      "home": "Leland",
+      "status": "final",
+      "home_score": 43,
+      "away_score": 67,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/game/leland-vs-south-delta-rolling-fork/12-23-2026/?c=2b9dd416-051e-4802-b93c-84654de02c5d",
+        "excerpt": "south delta vs leland | basketball | 12/23/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball south delta boys varsity basketball @ leland south delta 2-7 bulldogs 67 final 43 leland 1-11 cubs south de",
+        "date_excerpt": "12/23/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "girls",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-23",
+      "away": "South Delta",
+      "home": "Leland",
+      "status": "final",
+      "home_score": 39,
+      "away_score": 45,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/girls/game/leland-vs-south-delta-rolling-fork/12-23-2026/?c=062f8026-1c30-4a51-bf3f-8edc75fdf50d",
+        "excerpt": "south delta vs leland | basketball | 12/23/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball mississippi high school basketball south delta girls varsity basketball @ leland south delta 6-2 bulldogs 45 final 39 leland 4-8 cubs south del",
+        "date_excerpt": "12/23/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "boys",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-23",
+      "away": "Hamilton",
+      "home": "Marion County",
+      "status": "final",
+      "home_score": 39,
+      "away_score": 60,
+      "evidence": {
+        "url": "https://www.maxpreps.com/inter-state/basketball/game/hamilton-ms-vs-marion-county-guin-al/12-23-2026/?c=91d0f7e2-be15-46ac-a37f-7fe40dcc0f07",
+        "excerpt": "hamilton vs marion county | basketball | 12/23/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball alabama high school basketball hamilton boys varsity basketball @ marion county hamilton 7-4 lions 60 final 39 marion county 5-12 red ra",
+        "date_excerpt": "12/23/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "girls",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-23",
+      "away": "Starkville",
+      "home": "Marion County",
+      "status": "final",
+      "home_score": 58,
+      "away_score": 72,
+      "evidence": {
+        "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/marion-county-guin-al-vs-starkville-ms/12-23-2026/?c=52d6ba80-1ee2-4f6c-a576-383b15b18cb2",
+        "excerpt": "starkville vs marion county | basketball | 12/23/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball alabama high school basketball starkville girls varsity basketball @ marion county starkville 11-3 yellowjackets 72 final 58 marion county 10-4 red ra",
+        "date_excerpt": "12/23/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "girls",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-23",
+      "away": "Choctaw Central",
+      "home": "Campbell",
+      "status": "final",
+      "home_score": 56,
+      "away_score": 42,
+      "evidence": {
+        "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/campbell-smyrna-ga-vs-choctaw-central-philadelphia-ms/12-23-2026/?c=9b4213d1-8ed8-4fe9-a497-36269c099531",
+        "excerpt": "choctaw central vs campbell | basketball | 12/23/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball georgia high school basketball choctaw central girls varsity basketball vs. campbell choctaw central 7-9 ftng warriors 42 final 56 campbell 7-4 spartans cho",
+        "date_excerpt": "12/23/2026"
+      }
+    }
+  ],
+  "related_links": [],
+  "article": {
+    "reviewed": true,
+    "headline": "Mississippi basketball scores | Gentry boys hold off Humphreys County as Rams and South Delta sweep",
+    "headline_fact_ids": [
+      "game-0",
+      "game-1",
+      "game-2",
+      "game-3"
+    ],
+    "facts": [
+      {
+        "id": "record-0",
+        "kind": "record",
+        "claim": "Gentry 13-3, Humphreys County 7-4 following this game.",
+        "game_indexes": [
+          0
+        ],
+        "as_of_date": "2026-12-23",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/game/gentry-indianola-vs-humphreys-county-belzoni/12-23-2026/?c=a446ddde-db5f-4bd5-85af-b2c460aa8b25",
+          "excerpt": "high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball gentry boys varsity basketball @ humphreys county gentry 13-3 rams 52 final 50 humphreys county 7-4 h cow",
+          "subjects": [
+            "Gentry",
+            "Humphreys County"
+          ]
+        }
+      },
+      {
+        "id": "record-1",
+        "kind": "record",
+        "claim": "Gentry 9-8, Humphreys County 0-11 following this game.",
+        "game_indexes": [
+          1
+        ],
+        "as_of_date": "2026-12-23",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/girls/game/gentry-indianola-vs-humphreys-county-belzoni/12-23-2026/?c=b88b3d38-3732-4e9c-9548-e42a228bfb9f",
+          "excerpt": "high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball mississippi high school basketball gentry girls varsity basketball @ humphreys county gentry 9-8 rams 36 final 10 humphreys county 0-11 h co",
+          "subjects": [
+            "Gentry",
+            "Humphreys County"
+          ]
+        }
+      },
+      {
+        "id": "record-2",
+        "kind": "record",
+        "claim": "South Delta 2-7, Leland 1-11 following this game.",
+        "game_indexes": [
+          2
+        ],
+        "as_of_date": "2026-12-23",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/game/leland-vs-south-delta-rolling-fork/12-23-2026/?c=2b9dd416-051e-4802-b93c-84654de02c5d",
+          "excerpt": "high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball south delta boys varsity basketball @ leland south delta 2-7 bulldogs 67 final 43 leland 1-11 cubs south del",
+          "subjects": [
+            "South Delta",
+            "Leland"
+          ]
+        }
+      },
+      {
+        "id": "record-3",
+        "kind": "record",
+        "claim": "South Delta 6-2, Leland 4-8 following this game.",
+        "game_indexes": [
+          3
+        ],
+        "as_of_date": "2026-12-23",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/girls/game/leland-vs-south-delta-rolling-fork/12-23-2026/?c=062f8026-1c30-4a51-bf3f-8edc75fdf50d",
+          "excerpt": "high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball mississippi high school basketball south delta girls varsity basketball @ leland south delta 6-2 bulldogs 45 final 39 leland 4-8 cubs south delt",
+          "subjects": [
+            "South Delta",
+            "Leland"
+          ]
+        }
+      },
+      {
+        "id": "record-4",
+        "kind": "record",
+        "claim": "Hamilton 7-4, Marion County 5-12 following this game.",
+        "game_indexes": [
+          4
+        ],
+        "as_of_date": "2026-12-23",
+        "evidence": {
+          "url": "https://www.maxpreps.com/inter-state/basketball/game/hamilton-ms-vs-marion-county-guin-al/12-23-2026/?c=91d0f7e2-be15-46ac-a37f-7fe40dcc0f07",
+          "excerpt": "high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball alabama high school basketball hamilton boys varsity basketball @ marion county hamilton 7-4 lions 60 final 39 marion county 5-12 red rai",
+          "subjects": [
+            "Hamilton",
+            "Marion County"
+          ]
+        }
+      },
+      {
+        "id": "record-5",
+        "kind": "record",
+        "claim": "Starkville 11-3, Marion County 10-4 following this game.",
+        "game_indexes": [
+          5
+        ],
+        "as_of_date": "2026-12-23",
+        "evidence": {
+          "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/marion-county-guin-al-vs-starkville-ms/12-23-2026/?c=52d6ba80-1ee2-4f6c-a576-383b15b18cb2",
+          "excerpt": "high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball alabama high school basketball starkville girls varsity basketball @ marion county starkville 11-3 yellowjackets 72 final 58 marion county 10-4 red rai",
+          "subjects": [
+            "Starkville",
+            "Marion County"
+          ]
+        }
+      },
+      {
+        "id": "record-6",
+        "kind": "record",
+        "claim": "Choctaw Central 7-9, Campbell 7-4 following this game.",
+        "game_indexes": [
+          6
+        ],
+        "as_of_date": "2026-12-23",
+        "evidence": {
+          "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/campbell-smyrna-ga-vs-choctaw-central-philadelphia-ms/12-23-2026/?c=9b4213d1-8ed8-4fe9-a497-36269c099531",
+          "excerpt": "high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball georgia high school basketball choctaw central girls varsity basketball vs. campbell choctaw central 7-9 ftng warriors 42 final 56 campbell 7-4 spartans choc",
+          "subjects": [
+            "Choctaw Central",
+            "Campbell"
+          ]
+        }
+      },
+      {
+        "id": "quarters-0",
+        "kind": "result",
+        "claim": "Gentry scored 15, 7, 13 and 17 points by quarter. Humphreys County scored 12, 5, 17 and 16.",
+        "game_indexes": [
+          0
+        ],
+        "as_of_date": "2026-12-23",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/game/gentry-indianola-vs-humphreys-county-belzoni/12-23-2026/?c=a446ddde-db5f-4bd5-85af-b2c460aa8b25",
+          "excerpt": "boxscore q1 q2 q3 q4 final gentry 15 7 13 17 52 h humphreys county 12 5 17 16 50",
+          "subjects": [
+            "Gentry",
+            "Humphreys County"
+          ]
+        }
+      },
+      {
+        "id": "quarters-6",
+        "kind": "result",
+        "claim": "Choctaw Central scored 9, 14, 8 and 11 by quarter. Campbell scored 13, 12, 14 and 17.",
+        "game_indexes": [
+          6
+        ],
+        "as_of_date": "2026-12-23",
+        "evidence": {
+          "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/campbell-smyrna-ga-vs-choctaw-central-philadelphia-ms/12-23-2026/?c=9b4213d1-8ed8-4fe9-a497-36269c099531",
+          "excerpt": "boxscore q1 q2 q3 q4 final choctaw central 9 14 8 11 42 campbell 13 12 14 17 56",
+          "subjects": [
+            "Choctaw Central",
+            "Campbell"
+          ]
+        }
+      },
+      {
+        "id": "neutral",
+        "kind": "result",
+        "claim": "Choctaw Central played Campbell of Smyrna, Georgia, in a neutral tournament game.",
+        "game_indexes": [
+          6
+        ],
+        "as_of_date": "2026-12-23",
+        "evidence": {
+          "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/campbell-smyrna-ga-vs-choctaw-central-philadelphia-ms/12-23-2026/?c=9b4213d1-8ed8-4fe9-a497-36269c099531",
+          "excerpt": "on 12/23, the choctaw central varsity basketball team lost their neutral tournament game against campbell (smyrna, ga) by a score of 56-42.",
+          "subjects": [
+            "Choctaw Central",
+            "Campbell"
+          ]
+        }
+      }
+    ],
+    "html": "<p data-facts=\"game-0 game-1 quarters-0\">Gentry held off Humphreys County 52–50 in boys basketball Wednesday in the closer of two wins for the Rams in Belzoni. The Gentry girls beat Humphreys County 36–10 on Dec. 23.</p>\n<p data-facts=\"game-0 quarters-0\">The Gentry boys led 15–12 after one quarter and outscored Humphreys County 7–5 in the second. The Cowboys cut the lead to a single point by winning the third quarter 17–13, according to the MaxPreps box score.</p>\n<p data-facts=\"game-0 quarters-0 record-0 game-1 record-1\">Gentry had a 17–16 edge in the fourth to finish the night at 13–3. The Humphreys County boys fell to 7–4. The victory put the Gentry girls at 9–8 and left Humphreys County at 0–11.</p>\n<h2 data-facts=\"game-2 game-3\">South Delta wins twice at Leland</h2>\n<p data-facts=\"game-2 game-3 record-2 record-3\">South Delta picked up its second boys win of the season, beating Leland 67–43 to improve to 2–7. The South Delta girls won 45–39 to move to 6–2. Leland finished the night at 1–11 in boys basketball and 4–8 in girls basketball.</p>\n<h2 data-facts=\"game-4 game-5\">Hamilton and Starkville beat Marion County</h2>\n<p data-facts=\"game-4 game-5 record-4 record-5\">Two Mississippi teams won at Marion County in Guin, Alabama. Hamilton beat the Red Raiders 60–39 in the boys game to improve to 7–4. Starkville beat Marion County 72–58 in the girls game to move to 11–3.</p>\n<p data-facts=\"game-6 quarters-6 neutral record-6\">In a neutral-site tournament game, Choctaw Central’s girls outscored Campbell 14–12 in the second quarter. Campbell, from Smyrna, Georgia, took the third 14–8 and the fourth 17–11 to win 56–42. Choctaw Central fell to 7–9.</p>"
+  }
+}
