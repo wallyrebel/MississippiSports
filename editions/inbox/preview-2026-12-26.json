@@ -1,0 +1,119 @@
+{
+ "version": 1,
+ "edition": "preview",
+ "date": "2026-12-26",
+ "verified_at": "2026-12-26T19:11:29.331387+00:00",
+ "publish": true,
+ "checked_sports": [
+  "basketball",
+  "soccer"
+ ],
+ "games": [
+  {
+   "sport": "basketball",
+   "division": "boys",
+   "state": "MS",
+   "level": "high school varsity",
+   "date": "2026-12-26",
+   "home": "Greenwood",
+   "away": "Rosa Fort",
+   "status": "scheduled",
+   "start_time": "2026-12-26T19:30:00-06:00",
+   "evidence": {
+    "url": "https://www.maxpreps.com/ms/basketball/game/greenwood-vs-rosa-fort-tunica/12-26-2026/?c=52eb51bc-a2b6-493b-a5b4-8d4d89fbcf69",
+    "excerpt": "rosa fort vs greenwood | basketball | 12/26/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball rosa fort boys varsity basketball @ greenwood rosa fort lions 14-0 saturday, dec 26, 2026 7:30pm cst greenwood bulldogs 11-2 rosa fort boys varsity basketball @ greenwood game info the rosa fort varsity basketball team has an away non-conference game @ greenwood (ms) today @ 7:30p.",
+    "date_excerpt": "12/26/2026",
+    "time_excerpt": "7:30pm cst",
+    "away_name": "Rosa Fort",
+    "home_name": "Greenwood"
+   }
+  }
+ ],
+ "article": {
+  "reviewed": true,
+  "headline": "Rosa Fort and Greenwood have each allowed 575 points heading into Saturday’s game",
+  "headline_fact_ids": [
+   "game-0",
+   "records",
+   "defense"
+  ],
+  "html": "<p data-facts=\"game-0 records defense\">Rosa Fort and Greenwood have each allowed 575 points this season. The Lions played one more game to get there, and they bring a 14–0 record to Greenwood for a 7:30 p.m. Central tipoff Saturday, Dec. 26.</p><p data-facts=\"records defense\">The Bulldogs are 11–2 overall and 6–1 at home. The visiting Lions have won all six of their road games. On offense, Rosa Fort has scored 883 points to Greenwood’s 757.</p><h2 data-facts=\"bulldogs\">Greenwood wins twice by a basket against Yazoo County</h2><p data-facts=\"bulldogs\">Two of Greenwood’s last three wins came against Yazoo County, both by two points. The Bulldogs won 47–45 on the road and 48–46 at home. Between those games they beat Simmons 62–55.</p><p data-facts=\"bulldogs lions\">Greenwood also held Greenville to 33 points in a 37–33 win. Rosa Fort had an even closer call against Byers, winning 47–46 before beating Senatobia 66–51 and Overton 58–47.</p><h2 data-facts=\"bulldogs lions\">Different outcomes against Horn Lake</h2><p data-facts=\"lions bulldogs records\">Horn Lake is the common opponent on the two schedules. Rosa Fort held Horn Lake to 37 points in a 49–37 win. Horn Lake scored 63 against Greenwood and handed the Bulldogs a 63–48 loss. Saturday’s meeting in Greenwood is a non-district game.</p>",
+  "facts": [
+   {
+    "id": "records",
+    "kind": "record",
+    "game_indexes": [
+     0
+    ],
+    "as_of_date": "2026-12-26",
+    "claim": "Rosa Fort is 14-0, Greenwood is 11-2. Saturday, Dec. 26 at 7:30pm CST is a non-district game in Greenwood.",
+    "evidence": {
+     "url": "https://www.maxpreps.com/ms/basketball/game/greenwood-vs-rosa-fort-tunica/12-26-2026/?c=52eb51bc-a2b6-493b-a5b4-8d4d89fbcf69",
+     "subjects": [
+      "Greenwood",
+      "Rosa Fort"
+     ],
+     "excerpt": "high school basketball mississippi high school basketball rosa fort boys varsity basketball @ greenwood rosa fort lions 14-0 saturday, dec 26, 2026 7:30pm cst greenwood bulldogs 11-2 rosa fort boys varsity basketball @ greenwood game info the rosa fort varsity basketball team has an away non-conference game @ greenwood (ms) today @ 7:30p. scorekeeper a. hill ghs scorekeeper no scorekeeper sign up to score game matchup roster game details saturday, dec 26, 2026 7:30pm cst"
+    }
+   },
+   {
+    "id": "defense",
+    "kind": "record",
+    "game_indexes": [
+     0
+    ],
+    "as_of_date": "2026-12-26",
+    "claim": "Rosa Fort is 6-0 away and Greenwood is 6-1 at home. Both teams have allowed 575 points. Rosa Fort has scored 883 and Greenwood 757.",
+    "evidence": {
+     "url": "https://www.maxpreps.com/ms/basketball/game/greenwood-vs-rosa-fort-tunica/12-26-2026/?c=52eb51bc-a2b6-493b-a5b4-8d4d89fbcf69",
+     "subjects": [
+      "Rosa Fort",
+      "Greenwood"
+     ],
+     "excerpt": "team comparison rosa fort (tunica) 57.4 points/g greenwood - rosa fort (tunica) 22.4 rebounds/g greenwood - rosa fort (tunica) 0.6 assists/g greenwood - rosa fort (tunica) 4.7 steals/g greenwood - rosa fort (tunica) 4.2 blocks/g greenwood - key players avg. per game takaedrius maxwell #1 pg/sg points 30.1 -- not enough data trishaun jones #4 sf rebounds 10.2 -- not enough data trishaun jones #4 sf assists 0.9 -- not enough data takaedrius maxwell #1 pg/sg steals 2.4 -- not enough data trishaun jones #4 sf blocks 3.6 -- not enough data scoring averages final q1 q2 q3 q4 rosa fort 63.1 14.2 15.0 15.6 14.6 greenwood 58.2 14.2 14.2 15.4 14.5 rankings mississippi #11 #58 mississippi division 4a #2 #13 greenwood -- #2 memphis #8 -- season recap overall record 14-0 11-2 district 2-0 0-0 non-district 11-0 10-1 head to head 0-0 0-0 home 8-0 6-1 away 6-0 4-1 neutral 0-0 1-0 common opponent 1-0 0-1 playoff 0-0 0-0 in-state 12-0 11-2 out-of-state 2-0 0-0 win % 1.000 .846 district % 1.000 .000 pf 883 757 pa 575 575 common opponents horn lake 1-0 0-1"
+    }
+   },
+   {
+    "id": "lions",
+    "kind": "result",
+    "game_indexes": [
+     0
+    ],
+    "as_of_date": "2026-12-26",
+    "claim": "Rosa Fort beat Horn Lake 49-37, Byers 47-46, Senatobia 66-51 and Overton 58-47.",
+    "evidence": {
+     "url": "https://www.maxpreps.com/ms/tunica/rosa-fort-lions/basketball/schedule/",
+     "subjects": [
+      "Rosa Fort",
+      "Horn Lake",
+      "Byers",
+      "Senatobia",
+      "Overton"
+     ],
+     "excerpt": "rosa fort lions varsity boys basketball tunica, ms 246 followers 26-27 overall 14-0 district 2-0 (1st) ms rank 11 2026-27 v. basketball winter 26-27 winter 26-27 winter 26-27 winter 25-26 winter 25-26 winter 25-26 winter 24-25 winter 24-25 winter 24-25 winter 23-24 winter 23-24 winter 23-24 winter 22-23 winter 22-23 winter 22-23 winter 21-22 winter 21-22 winter 21-22 winter 20-21 winter 20-21 winter 20-21 winter 19-20 winter 19-20 winter 19-20 winter 18-19 winter 18-19 winter 18-19 winter 17-18 winter 17-18 winter 17-18 winter 16-17 winter 16-17 winter 16-17 winter 15-16 winter 15-16 winter 15-16 winter 14-15 winter 14-15 winter 14-15 winter 13-14 winter 13-14 winter 13-14 winter 12-13 winter 12-13 winter 12-13 winter 11-12 winter 11-12 winter 11-12 winter 10-11 winter 10-11 winter 09-10 winter 08-09 winter 07-08 winter 06-07 winter 05-06 home schedule roster videos stats standings rankings news more basketball ms basketball rosa fort high school basketball basketball schedule rosa fort basketball schedule 2026-27 next game away • non-district rosa fort 14-0 greenwood 11-2 rosa fort 14-0 sat, 12/26 @ 7:30pm preview game greenwood 11-2 watch preview game going to the game? provide score updates overall 14-0 1.000 win pct district 2-0 1st 4a region 3 home 8-0 away 6-0 neutral 0-0 pf 883 pa 575 streak 14w * district ** playoffs *** tournament date/time opponent result watch game info 11/7 1:30pm @ water valley w 61-33 box score 11/10 6:00pm vs horn lake w 49-37 watch replay box score 11/12 6:00pm vs leflore county w 63-20 watch replay box score 11/18 7:30pm @ riverside w 68-22 box score 11/19 7:30pm @ amanda elzy w 75-36 watch replay box score 11/20 7:00pm @ holly springs w 60-42 box score 11/28 5:00pm vs rca*** w 61-58 box score 12/1 7:30pm vs holly springs w 76-43 watch replay box score 12/5 7:30pm vs palmer w 62-47 box score 12/8 7:30pm vs ripley* w 71-51 watch replay box score 12/11 7:30pm @ leflore county w 66-42 watch replay box score 12/15 7:30pm vs byers w 47-46 watch replay box score 12/17 7:30pm @ senatobia* w 66-51 watch replay box score 12/19 7:30pm vs overton w 58-47 watch replay box score date/time opponent tickets watch game info 12/26 7:30pm @ greenwood watch preview game"
+    }
+   },
+   {
+    "id": "bulldogs",
+    "kind": "result",
+    "game_indexes": [
+     0
+    ],
+    "as_of_date": "2026-12-26",
+    "claim": "Greenwood lost 63-48 to Horn Lake and beat Greenville 37-33, Yazoo County 47-45, Simmons 62-55 and Yazoo County 48-46.",
+    "evidence": {
+     "url": "https://www.maxpreps.com/ms/greenwood/greenwood-bulldogs/basketball/schedule/",
+     "subjects": [
+      "Greenwood",
+      "Horn Lake",
+      "Greenville",
+      "Yazoo County",
+      "Simmons"
+     ],
+     "excerpt": "greenwood bulldogs varsity boys basketball greenwood, ms 323 followers 26-27 overall 11-2 district 0-0 (1st) ms rank 58 2026-27 v. basketball winter 26-27 winter 26-27 winter 25-26 winter 25-26 winter 24-25 winter 24-25 winter 23-24 winter 23-24 winter 22-23 winter 22-23 winter 21-22 winter 21-22 winter 20-21 winter 20-21 winter 19-20 winter 19-20 winter 18-19 winter 18-19 winter 17-18 winter 17-18 winter 16-17 winter 16-17 winter 15-16 winter 15-16 winter 14-15 winter 14-15 winter 13-14 winter 13-14 winter 12-13 winter 12-13 winter 11-12 winter 11-12 winter 10-11 winter 10-11 winter 09-10 winter 08-09 winter 07-08 winter 06-07 winter 05-06 home schedule roster videos standings rankings news more basketball ms basketball greenwood high school basketball basketball schedule greenwood basketball schedule 2026-27 next game home • non-district greenwood 11-2 rosa fort 14-0 greenwood 11-2 sat, 12/26 @ 7:30pm preview game rosa fort 14-0 watch preview game live scores will be provided by ahmad hill overall 11-2 0.846 win pct district 0-0 1st 4a region 4 home 6-1 away 4-1 neutral 1-0 pf 757 pa 575 streak 7w * district ** playoffs *** tournament date/time opponent result watch game info 11/3 7:30pm @ greenville w 66-64 box score 11/7 7:30pm @ grenada*** l 52-46 box score 11/10 7:30pm vs leland w 74-37 watch replay box score 11/17 7:30pm @ north side w 69-26 box score 11/19 7:30pm vs holmes county central w 56-43 watch replay box score 11/21 2:30pm vs horn lake l 63-48 watch replay box score 11/21 7:30pm vs delta streets academy*** w 66-52 box score 12/2 6:00pm @ simmons w 79-17 box score 12/8 7:30pm vs north side w 59-42 watch replay box score 12/10 7:30pm vs greenville w 37-33 watch replay box score 12/15 7:30pm @ yazoo county w 47-45 watch replay box score 12/18 7:30pm vs simmons w 62-55 watch replay box score 12/22 7:30pm vs yazoo county w 48-46 watch replay box score date/time opponent tickets watch game info 12/26 7:30pm vs rosa fort watch preview game"
+    }
+   }
+  ]
+ },
+ "related_links": []
+}
