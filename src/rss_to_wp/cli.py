@@ -420,11 +420,19 @@ def process_entry(
     image_result = None
     image_alt = title[:100]
 
-    # Check for feed-specific default image first (e.g., NEMCC logo)
-    if feed_config.default_image:
-        from pathlib import Path
-        # Resolve path relative to config file directory
-        config_dir = Path(config_path).parent if config_path else Path(".")
+    config_dir = Path(config_path).parent if config_path else Path(".")
+    artwork = feed_config.article_images.get(link)
+    if artwork:
+        # An exact source match reserves the image. Never silently substitute a
+        # third-party photo if the approved asset is missing or unreadable.
+        asset = config_dir / "assets" / artwork.filename
+        if asset.is_symlink() or not asset.is_file():
+            logger.error("article_image_missing", filename=artwork.filename)
+            return None
+        image_result = (asset.read_bytes(), artwork.filename, "image/jpeg")
+        image_alt = artwork.alt
+        logger.info("using_article_image", filename=artwork.filename)
+    elif feed_config.default_image:
         image_path = config_dir / feed_config.default_image
         if image_path.exists():
             logger.info("using_default_feed_image", path=str(image_path))
@@ -447,7 +455,7 @@ def process_entry(
                 image_url = None
 
     # Try scraping image from source URL if RSS image not found
-    if not image_url and link:
+    if not artwork and not image_url and link:
         scraped_image_url = scrape_image_from_url(link)
         if scraped_image_url:
             logger.info("using_scraped_image", url=scraped_image_url)
@@ -488,6 +496,9 @@ def process_entry(
             filename=filename,
             alt_text=image_alt,
         )
+        if artwork and not featured_media_id:
+            logger.error("article_image_upload_failed", filename=artwork.filename)
+            return None
 
     # Route by configured school and coverage section, independently of AI tags.
     category_ids = []

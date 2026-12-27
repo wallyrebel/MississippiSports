@@ -49,6 +49,7 @@ RULES:
 6. Avoid editorializing or adding opinions
 7. Do NOT fabricate facts, quotes, or details not present in the source
 8. If information is missing, do not invent it
+   For broadcasts, use only roles expressly listed in the source. A name under "Talent" does not establish who handles play-by-play or analysis.
 9. Write substantive original reporting proportional to the available facts; omit repetition and filler
 10. Use proper AP style for numbers, dates, titles, etc.
 11. Empty input, site navigation, video footer text, or access errors are not stories. Return null for headline and body when no article can be written.

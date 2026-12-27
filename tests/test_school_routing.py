@@ -22,6 +22,45 @@ def no_images(monkeypatch):
         monkeypatch.setattr(cli, name, Mock(return_value=None))
 
 
+@pytest.mark.parametrize("mode", ["selected", "other", "missing", "upload_failed"])
+def test_article_art_is_reserved_only_for_the_exact_story(tmp_path, settings, no_images, mode):
+    link = "https://example.com/news/game"
+    feed = FeedConfig(name="Basketball", url="https://example.com/rss",
+                      article_images={link: {"filename": "game.jpg", "alt": "Game time"}})
+    asset = tmp_path / "assets" / "game.jpg"
+    asset.parent.mkdir()
+    if mode != "missing":
+        asset.write_bytes(b"approved")
+    wp = Mock()
+    wp.upload_media.return_value = None if mode == "upload_failed" else 27
+    rewriter = Mock()
+    rewriter.rewrite.return_value = {"headline": "Report", "body": "<p>Report.</p>"}
+    entry = {"title": "Game", "summary": "A report",
+             "link": link + "-recap" if mode == "other" else link}
+    cli.process_entry(entry, feed, settings, rewriter, wp, False, Mock(),
+                      config_path=str(tmp_path / "feeds.yaml"))
+    if mode == "other":
+        cli.find_rss_image.assert_called_once()
+        wp.upload_media.assert_not_called()
+        return
+    cli.find_rss_image.assert_not_called()
+    cli.scrape_image_from_url.assert_not_called()
+    cli.find_fallback_image.assert_not_called()
+    if mode == "selected":
+        wp.upload_media.assert_called_once_with(image_bytes=b"approved", filename="game.jpg",
+                                                alt_text="Game time")
+        assert wp.create_post.call_args.kwargs["featured_media_id"] == 27
+    else:
+        wp.create_post.assert_not_called()
+
+
+def test_article_image_filenames_stay_inside_assets():
+    with pytest.raises(ValueError):
+        FeedConfig(name="Test", url="https://example.com/rss",
+                   article_images={"https://example.com/game": {"filename": "../game.jpg",
+                                                                "alt": "Game"}})
+
+
 def test_all_configured_feeds_have_a_school_and_college_section():
     feeds = load_feeds_config(Path(__file__).parents[1] / "feeds.yaml").feeds
     assert len(feeds) == 253

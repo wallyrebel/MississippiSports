@@ -782,6 +782,10 @@ feeds:
 
   - name: "MSU Men's Basketball"
     url: "https://hailstate.com/rss?path=mbball"
+    article_images:
+      "https://hailstate.com/news/2026/12/27/mens-basketball-mens-hoops-takes-on-campbell-to-wrap-non-conference-slate":
+        filename: msu-campbell-2026-12-28.jpg
+        alt: "Campbell at Mississippi State, men's basketball. Humphrey Coliseum in Starkville, Dec. 28, 2026, at 6:30 p.m. Central."
     category: "Sports"
     additional_categories: ["College","Mississippi State"]
     enabled: true

@@ -12,6 +12,13 @@ from pydantic import BaseModel, Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
+class ArticleImage(BaseModel):
+    """Desk-approved JPEG in the repository's assets directory."""
+
+    filename: str = Field(pattern=r"^[A-Za-z0-9_-]+\.jpg$")
+    alt: str = Field(min_length=1)
+
+
 class FeedConfig(BaseModel):
     """Configuration for a single RSS feed."""
 
@@ -23,6 +30,7 @@ class FeedConfig(BaseModel):
     max_per_run: int = Field(default=5, ge=1)
     use_original_title: bool = False
     default_image: Optional[str] = None  # Path to default image file for this feed
+    article_images: dict[str, ArticleImage] = Field(default_factory=dict)
     enabled: bool = True
 
     @property
