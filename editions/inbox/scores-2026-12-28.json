@@ -1,0 +1,402 @@
+{
+  "version": 1,
+  "edition": "scores",
+  "date": "2026-12-28",
+  "verified_at": "2026-12-29T19:25:38.765026+00:00",
+  "publish": true,
+  "checked_sports": [
+    "basketball",
+    "soccer",
+    "football",
+    "volleyball"
+  ],
+  "games": [
+    {
+      "sport": "basketball",
+      "division": "boys",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-28",
+      "away": "Clinton",
+      "home": "Leake",
+      "status": "final",
+      "home_score": 61,
+      "away_score": 60,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/game/clinton-vs-leake-carthage/12-28-2026/?c=100014c5-62a4-41ed-84b9-ef960620a547",
+        "excerpt": "clinton vs leake | basketball | 12/28/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball clinton boys varsity basketball @ leake clinton 4-13 arrows 60 final 61 leake 8-6 gators clinton boys vars",
+        "date_excerpt": "12/28/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "boys",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-28",
+      "away": "Kennedy",
+      "home": "Biloxi",
+      "status": "final",
+      "home_score": 53,
+      "away_score": 51,
+      "evidence": {
+        "url": "https://www.maxpreps.com/inter-state/basketball/game/biloxi-ms-vs-kennedy-new-orleans-la/12-28-2026/?c=247987b9-5389-4110-8685-a7f68de8389b",
+        "excerpt": "kennedy vs biloxi | basketball | 12/28/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball kennedy boys varsity basketball vs. biloxi kennedy 3-8 k leopards 51 final 53 biloxi 8-7 indians kennedy boys va",
+        "date_excerpt": "12/28/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "boys",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-28",
+      "away": "Thrasher",
+      "home": "Hickory Flat",
+      "status": "final",
+      "home_score": 63,
+      "away_score": 65,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/game/hickory-flat-vs-thrasher-booneville/12-28-2026/?c=8bb0dc36-8242-4db7-8d2d-4571ba3ecf0d",
+        "excerpt": "thrasher vs hickory flat | basketball | 12/28/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball thrasher boys varsity basketball @ hickory flat thrasher 3-12 t rebels 65 final 63 hickory flat 9-10 rebels thrasher",
+        "date_excerpt": "12/28/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "girls",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-28",
+      "away": "Thrasher",
+      "home": "Hickory Flat",
+      "status": "final",
+      "home_score": 53,
+      "away_score": 17,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/girls/game/hickory-flat-vs-thrasher-booneville/12-28-2026/?c=69f48db1-006e-4072-a7be-535487b64f4b",
+        "excerpt": "thrasher vs hickory flat | basketball | 12/28/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball mississippi high school basketball thrasher girls varsity basketball @ hickory flat thrasher 1-14 t rebels 17 final 53 hickory flat 15-4 rebels thrasher",
+        "date_excerpt": "12/28/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "boys",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-28",
+      "away": "Velma Jackson",
+      "home": "Provine",
+      "status": "final",
+      "home_score": 64,
+      "away_score": 60,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/game/provine-jackson-vs-velma-jackson-camden/12-28-2026/?c=ba5cfbd9-4a34-4c22-8ecd-27ea061d86f1",
+        "excerpt": "velma jackson vs provine | basketball | 12/28/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball velma jackson boys varsity basketball @ provine velma jackson 7-7 v falcons 60 final 64 provine 8-7 rams velma jackson boy",
+        "date_excerpt": "12/28/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "girls",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-28",
+      "away": "Velma Jackson",
+      "home": "Provine",
+      "status": "final",
+      "home_score": 61,
+      "away_score": 24,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/girls/game/provine-jackson-vs-velma-jackson-camden/12-28-2026/?c=e2f602ba-f892-428f-bc37-96817df9e050",
+        "excerpt": "velma jackson vs provine | basketball | 12/28/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball mississippi high school basketball velma jackson girls varsity basketball @ provine velma jackson 6-9 v falcons 24 final 61 provine 12-4 rams velma jackson gi",
+        "date_excerpt": "12/28/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "boys",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-28",
+      "away": "Central Holmes Christian",
+      "home": "Lafayette",
+      "status": "final",
+      "home_score": 57,
+      "away_score": 53,
+      "evidence": {
+        "url": "https://www.maxpreps.com/ms/basketball/game/central-holmes-christian-lexington-vs-lafayette-oxford/12-28-2026/?c=f5e7d7d7-5dd7-4fc5-9b60-a2a45712d020",
+        "excerpt": "central holmes christian vs lafayette | basketball | 12/28/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball mississippi high school basketball chchs boys varsity basketball vs. lafayette central holmes christian 1-2 trojans 53 final 57 lafayette 7-7 commodores chchs boy",
+        "date_excerpt": "12/28/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "girls",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-28",
+      "away": "Mae Jemison",
+      "home": "Lafayette",
+      "status": "final",
+      "home_score": 41,
+      "away_score": 61,
+      "evidence": {
+        "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/lafayette-oxford-ms-vs-mae-jemison-huntsville-al/12-28-2026/?c=e0d5e15c-9195-47a9-8845-71085e44a805",
+        "excerpt": "mae jemison vs lafayette | basketball | 12/28/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball mississippi high school basketball mae jemison girls varsity basketball vs. lafayette mae jemison 10-6 jaguars 61 final 41 lafayette 4-10 commodores mae jemi",
+        "date_excerpt": "12/28/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "boys",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-28",
+      "away": "Oxford",
+      "home": "Orlando Christian Prep",
+      "status": "final",
+      "home_score": 69,
+      "away_score": 45,
+      "evidence": {
+        "url": "https://www.maxpreps.com/inter-state/basketball/game/orlando-christian-prep-fl-vs-oxford-ms/12-28-2026/?c=2ef983c8-2fd2-4a07-bef6-fbff0fe0769e",
+        "excerpt": "oxford vs orlando christian prep | basketball | 12/28/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school basketball florida high school basketball oxford boys varsity basketball vs. ocp oxford 8-6 chargers 45 final 69 orlando christian prep 9-2 warrior",
+        "date_excerpt": "12/28/2026"
+      }
+    },
+    {
+      "sport": "basketball",
+      "division": "girls",
+      "state": "MS",
+      "level": "high school varsity",
+      "date": "2026-12-28",
+      "away": "Saraland",
+      "home": "Oxford",
+      "status": "final",
+      "home_score": 44,
+      "away_score": 58,
+      "evidence": {
+        "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/oxford-ms-vs-saraland-al/12-28-2026/?c=cf39c83e-4ee6-4b6d-8fe4-b5bfd79a7825",
+        "excerpt": "saraland vs oxford | basketball | 12/28/2026 skip to main content maxpreps nfhs network streaming maxpreps advantage coach tools football football home teams players states scores rankings stat leaders photos playoffs videos record book news live streams baseball baseball home teams players states scores rankings stat leaders photos playoffs record book news live streams b. basketball b. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. basketball g. basketball home teams players states scores rankings stat leaders photos playoffs videos record book news live streams g. volleyball g. volleyball home teams players states scores rankings stat leaders photos playoffs record book news live streams popular sports all sports boys baseball basketball beach volleyball cross country football golf ice hockey lacrosse soccer swimming tennis track & field volleyball water polo wrestling girls basketball beach volleyball cross country field hockey flag football golf ice hockey lacrosse soccer softball swimming tennis track & field volleyball water polo apps maxpreps follow your favorite high school teams and players mp stats for ipad stat keeping for basketball teams pro photography photo galleries explore and purchase photos of your local teams and players watch video center see top plays & highlights of the best high school sports live streams & replays get access to live game streams and full replays for 8000+ schools content contributors coaches set up your high school team gofan ticketing digital tickets don't miss the action – get official tickets sign in high school girls basketball mississippi high school basketball saraland girls varsity basketball vs. oxford saraland 13-1 spartans 58 final 44 oxford 9-7 chargers saraland girls",
+        "date_excerpt": "12/28/2026"
+      }
+    }
+  ],
+  "related_links": [],
+  "article": {
+    "reviewed": true,
+    "headline": "Mississippi basketball scores | Leake edges Clinton 61–60 as Biloxi and Thrasher win close games",
+    "headline_fact_ids": [
+      "game-0",
+      "game-1",
+      "game-2"
+    ],
+    "facts": [
+      {
+        "id": "record-0",
+        "kind": "record",
+        "claim": "Clinton 4-13, Leake 8-6 following this game.",
+        "game_indexes": [
+          0
+        ],
+        "as_of_date": "2026-12-28",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/game/clinton-vs-leake-carthage/12-28-2026/?c=100014c5-62a4-41ed-84b9-ef960620a547",
+          "excerpt": "clinton 4-13 arrows 60 final 61 leake 8-6 gators clinton boys vars",
+          "subjects": [
+            "Clinton",
+            "Leake"
+          ]
+        }
+      },
+      {
+        "id": "record-1",
+        "kind": "record",
+        "claim": "Kennedy 3-8, Biloxi 8-7 following this game.",
+        "game_indexes": [
+          1
+        ],
+        "as_of_date": "2026-12-28",
+        "evidence": {
+          "url": "https://www.maxpreps.com/inter-state/basketball/game/biloxi-ms-vs-kennedy-new-orleans-la/12-28-2026/?c=247987b9-5389-4110-8685-a7f68de8389b",
+          "excerpt": "kennedy 3-8 k leopards 51 final 53 biloxi 8-7 indians kennedy boys va",
+          "subjects": [
+            "Kennedy",
+            "Biloxi"
+          ]
+        }
+      },
+      {
+        "id": "record-2",
+        "kind": "record",
+        "claim": "Thrasher 3-12, Hickory Flat 9-10 following this game.",
+        "game_indexes": [
+          2
+        ],
+        "as_of_date": "2026-12-28",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/game/hickory-flat-vs-thrasher-booneville/12-28-2026/?c=8bb0dc36-8242-4db7-8d2d-4571ba3ecf0d",
+          "excerpt": "thrasher 3-12 t rebels 65 final 63 hickory flat 9-10 rebels thrasher",
+          "subjects": [
+            "Thrasher",
+            "Hickory Flat"
+          ]
+        }
+      },
+      {
+        "id": "record-3",
+        "kind": "record",
+        "claim": "Thrasher 1-14, Hickory Flat 15-4 following this game.",
+        "game_indexes": [
+          3
+        ],
+        "as_of_date": "2026-12-28",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/girls/game/hickory-flat-vs-thrasher-booneville/12-28-2026/?c=69f48db1-006e-4072-a7be-535487b64f4b",
+          "excerpt": "thrasher 1-14 t rebels 17 final 53 hickory flat 15-4 rebels thrasher",
+          "subjects": [
+            "Thrasher",
+            "Hickory Flat"
+          ]
+        }
+      },
+      {
+        "id": "record-4",
+        "kind": "record",
+        "claim": "Velma Jackson 7-7, Provine 8-7 following this game.",
+        "game_indexes": [
+          4
+        ],
+        "as_of_date": "2026-12-28",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/game/provine-jackson-vs-velma-jackson-camden/12-28-2026/?c=ba5cfbd9-4a34-4c22-8ecd-27ea061d86f1",
+          "excerpt": "velma jackson 7-7 v falcons 60 final 64 provine 8-7 rams velma jackson boy",
+          "subjects": [
+            "Velma Jackson",
+            "Provine"
+          ]
+        }
+      },
+      {
+        "id": "record-5",
+        "kind": "record",
+        "claim": "Velma Jackson 6-9, Provine 12-4 following this game.",
+        "game_indexes": [
+          5
+        ],
+        "as_of_date": "2026-12-28",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/girls/game/provine-jackson-vs-velma-jackson-camden/12-28-2026/?c=e2f602ba-f892-428f-bc37-96817df9e050",
+          "excerpt": "velma jackson 6-9 v falcons 24 final 61 provine 12-4 rams velma jackson gi",
+          "subjects": [
+            "Velma Jackson",
+            "Provine"
+          ]
+        }
+      },
+      {
+        "id": "record-6",
+        "kind": "record",
+        "claim": "Central Holmes Christian 1-2, Lafayette 7-7 following this game.",
+        "game_indexes": [
+          6
+        ],
+        "as_of_date": "2026-12-28",
+        "evidence": {
+          "url": "https://www.maxpreps.com/ms/basketball/game/central-holmes-christian-lexington-vs-lafayette-oxford/12-28-2026/?c=f5e7d7d7-5dd7-4fc5-9b60-a2a45712d020",
+          "excerpt": "central holmes christian 1-2 trojans 53 final 57 lafayette 7-7 commodores chchs boy",
+          "subjects": [
+            "Central Holmes Christian",
+            "Lafayette"
+          ]
+        }
+      },
+      {
+        "id": "record-7",
+        "kind": "record",
+        "claim": "Mae Jemison 10-6, Lafayette 4-10 following this game.",
+        "game_indexes": [
+          7
+        ],
+        "as_of_date": "2026-12-28",
+        "evidence": {
+          "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/lafayette-oxford-ms-vs-mae-jemison-huntsville-al/12-28-2026/?c=e0d5e15c-9195-47a9-8845-71085e44a805",
+          "excerpt": "mae jemison 10-6 jaguars 61 final 41 lafayette 4-10 commodores mae jemi",
+          "subjects": [
+            "Mae Jemison",
+            "Lafayette"
+          ]
+        }
+      },
+      {
+        "id": "quarters-7",
+        "kind": "result",
+        "claim": "Mae Jemison scored 15, 24, 20, 2 by quarter and Lafayette scored 7, 8, 14, 12 by quarter",
+        "game_indexes": [
+          7
+        ],
+        "as_of_date": "2026-12-28",
+        "evidence": {
+          "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/lafayette-oxford-ms-vs-mae-jemison-huntsville-al/12-28-2026/?c=e0d5e15c-9195-47a9-8845-71085e44a805",
+          "excerpt": "boxscore q1 q2 q3 q4 final mae jemison 15 24 20 2 61 lafayette 7 8 14 12 41",
+          "subjects": [
+            "Mae Jemison",
+            "Lafayette"
+          ]
+        }
+      },
+      {
+        "id": "record-8",
+        "kind": "record",
+        "claim": "Oxford 8-6, Orlando Christian Prep 9-2 following this game.",
+        "game_indexes": [
+          8
+        ],
+        "as_of_date": "2026-12-28",
+        "evidence": {
+          "url": "https://www.maxpreps.com/inter-state/basketball/game/orlando-christian-prep-fl-vs-oxford-ms/12-28-2026/?c=2ef983c8-2fd2-4a07-bef6-fbff0fe0769e",
+          "excerpt": "oxford 8-6 chargers 45 final 69 orlando christian prep 9-2 warrior",
+          "subjects": [
+            "Oxford",
+            "Orlando Christian Prep"
+          ]
+        }
+      },
+      {
+        "id": "quarters-8",
+        "kind": "result",
+        "claim": "Oxford scored 16, 8, 12, 9 by quarter and Orlando Christian Prep scored 18, 19, 15, 17 by quarter",
+        "game_indexes": [
+          8
+        ],
+        "as_of_date": "2026-12-28",
+        "evidence": {
+          "url": "https://www.maxpreps.com/inter-state/basketball/game/orlando-christian-prep-fl-vs-oxford-ms/12-28-2026/?c=2ef983c8-2fd2-4a07-bef6-fbff0fe0769e",
+          "excerpt": "boxscore q1 q2 q3 q4 final oxford 16 8 12 9 45 orlando christian prep 18 19 15 17 69",
+          "subjects": [
+            "Oxford",
+            "Orlando Christian Prep"
+          ]
+        }
+      },
+      {
+        "id": "record-9",
+        "kind": "record",
+        "claim": "Saraland 13-1, Oxford 9-7 following this game.",
+        "game_indexes": [
+          9
+        ],
+        "as_of_date": "2026-12-28",
+        "evidence": {
+          "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/oxford-ms-vs-saraland-al/12-28-2026/?c=cf39c83e-4ee6-4b6d-8fe4-b5bfd79a7825",
+          "excerpt": "saraland 13-1 spartans 58 final 44 oxford 9-7 chargers saraland girls",
+          "subjects": [
+            "Saraland",
+            "Oxford"
+          ]
+        }
+      }
+    ],
+    "html": "<p data-facts=\"game-0 game-1 game-2 game-4 game-5\">Leake edged Clinton 61–60 Monday in the closest of three boys basketball games with tight finishes. Biloxi beat Kennedy 53–51 and Thrasher beat Hickory Flat 65–63, while Provine swept Velma Jackson in boys and girls play on Dec. 28.</p>\n<p data-facts=\"game-0 game-1 record-0 record-1\">Leake improved to 8–6 with the win over Clinton, which fell to 4–13. Biloxi beat Kennedy 53–51 to improve to 8–7, according to the MaxPreps results.</p>\n<h2 data-facts=\"game-2 game-3\">Thrasher and Hickory Flat split</h2>\n<p data-facts=\"game-2 game-3 record-2 record-3\">Thrasher earned its third boys win of the season, 65–63 at Hickory Flat. The loss left the Hickory Flat boys at 9–10. Hickory Flat’s girls beat Thrasher 53–17 to improve to 15–4.</p>\n<p data-facts=\"game-4 game-5 record-4 record-5\">The Provine boys held off Velma Jackson 64–60, leaving Provine at 8–7 and Velma Jackson at 7–7. In the girls game, Provine held Velma Jackson to 24 points in a 61–24 win to reach 12–4.</p>\n<h2 data-facts=\"game-6 record-6 game-7\">Lafayette boys even their record</h2>\n<p data-facts=\"game-6 record-6 game-7 record-7 quarters-7\">Lafayette’s boys beat Central Holmes Christian 57–53 to get back to 7–7. The Lafayette girls fell to 4–10 with a 61–41 loss to Mae Jemison.</p>\n<p data-facts=\"game-7 quarters-7\">Mae Jemison opened a 15–7 lead in the first quarter and outscored Lafayette 24–8 in the second. Lafayette had a 12–2 edge in the fourth after Mae Jemison scored 20 points in the third.</p>\n<p data-facts=\"game-8 record-8 quarters-8 game-9 record-9\">Oxford trailed Orlando Christian Prep 18–16 after one quarter in the boys game. Orlando Christian Prep took the second 19–8 and went on to win 69–45. Oxford dropped to 8–6. The Oxford girls fell to 9–7 after a 58–44 loss to Saraland, which improved to 13–1.</p>"
+  }
+}
