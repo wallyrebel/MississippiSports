@@ -93,7 +93,7 @@ feeds:
     additional_categories: ["College","William Carey"]
     enabled: true
 
-  # Blue Mountain Christian University Sports Feeds
+  # Blue Mountain uses team-specific path codes. Unknown codes return all sports, even on HTTP 200.
   - name: "BMCU Baseball"
     url: "https://bmcusports.com/rss.aspx?path=baseball"
     category: "Sports"
@@ -116,7 +116,7 @@ feeds:
     enabled: true
 
   - name: "BMCU Volleyball"
-    url: "https://bmcusports.com/rss.aspx?path=vball"
+    url: "https://bmcusports.com/rss.aspx?path=wvball"
     category: "Sports"
     additional_categories: ["College","Blue Mountain Christian"]
     default_tags: ["Blue Mountain Christian"]
@@ -137,14 +137,14 @@ feeds:
     enabled: true
 
   - name: "BMCU Men's Cross Country"
-    url: "https://bmcusports.com/rss.aspx?path=xcross"
+    url: "https://bmcusports.com/rss.aspx?path=mcross"
     category: "Sports"
     additional_categories: ["College","Blue Mountain Christian"]
     default_tags: ["Blue Mountain Christian"]
     enabled: true
 
   - name: "BMCU Women's Cross Country"
-    url: "https://bmcusports.com/rss.aspx?path=wxcross"
+    url: "https://bmcusports.com/rss.aspx?path=wcross"
     category: "Sports"
     additional_categories: ["College","Blue Mountain Christian"]
     default_tags: ["Blue Mountain Christian"]
@@ -164,22 +164,43 @@ feeds:
     default_tags: ["Blue Mountain Christian"]
     enabled: true
 
-  - name: "BMCU Golf"
-    url: "https://bmcusports.com/rss.aspx?path=golf"
+  - name: "BMCU Men's Golf"
+    url: "https://bmcusports.com/rss.aspx?path=mgolf"
     category: "Sports"
     additional_categories: ["College","Blue Mountain Christian"]
     default_tags: ["Blue Mountain Christian"]
     enabled: true
 
-  - name: "BMCU Tennis"
-    url: "https://bmcusports.com/rss.aspx?path=tennis"
+  - name: "BMCU Women's Golf"
+    url: "https://bmcusports.com/rss.aspx?path=wgolf"
     category: "Sports"
     additional_categories: ["College","Blue Mountain Christian"]
     default_tags: ["Blue Mountain Christian"]
     enabled: true
 
-  - name: "BMCU Bowling"
-    url: "https://bmcusports.com/rss.aspx?path=bowling"
+  - name: "BMCU Men's Tennis"
+    url: "https://bmcusports.com/rss.aspx?path=mten"
+    category: "Sports"
+    additional_categories: ["College","Blue Mountain Christian"]
+    default_tags: ["Blue Mountain Christian"]
+    enabled: true
+
+  - name: "BMCU Women's Tennis"
+    url: "https://bmcusports.com/rss.aspx?path=wten"
+    category: "Sports"
+    additional_categories: ["College","Blue Mountain Christian"]
+    default_tags: ["Blue Mountain Christian"]
+    enabled: true
+
+  - name: "BMCU Men's Bowling"
+    url: "https://bmcusports.com/rss.aspx?path=mbowl"
+    category: "Sports"
+    additional_categories: ["College","Blue Mountain Christian"]
+    default_tags: ["Blue Mountain Christian"]
+    enabled: true
+
+  - name: "BMCU Women's Bowling"
+    url: "https://bmcusports.com/rss.aspx?path=wbowl"
     category: "Sports"
     additional_categories: ["College","Blue Mountain Christian"]
     default_tags: ["Blue Mountain Christian"]
@@ -207,14 +228,14 @@ feeds:
     enabled: true
 
   - name: "BMCU Bass Fishing"
-    url: "https://bmcusports.com/rss.aspx?path=bassfishing"
+    url: "https://bmcusports.com/rss.aspx?path=bass_fishing"
     category: "Sports"
     additional_categories: ["College","Blue Mountain Christian"]
     default_tags: ["Blue Mountain Christian"]
     enabled: true
 
   - name: "BMCU Powerlifting"
-    url: "https://bmcusports.com/rss.aspx?path=powerlifting"
+    url: "https://bmcusports.com/rss.aspx?path=powerlift"
     category: "Sports"
     additional_categories: ["College","Blue Mountain Christian"]
     default_tags: ["Blue Mountain Christian"]

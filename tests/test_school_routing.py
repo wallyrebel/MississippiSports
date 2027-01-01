@@ -63,7 +63,7 @@ def test_article_image_filenames_stay_inside_assets():
 
 def test_all_configured_feeds_have_a_school_and_college_section():
     feeds = load_feeds_config(Path(__file__).parents[1] / "feeds.yaml").feeds
-    assert len(feeds) == 253
+    assert len(feeds) == 256
     schools = set()
     for feed in feeds:
         assert feed.default_category == "Sports"
@@ -77,6 +77,28 @@ def test_all_configured_feeds_have_a_school_and_college_section():
     assert "Mississippi State" in by_name["MSU Football"].category_names
     assert "Jackson State" in by_name["JSU Football"].category_names
     assert "Juco News" in by_name["Hinds Football"].category_names
+
+
+def test_blue_mountain_feeds_use_school_sport_paths():
+    # Unknown Sidearm codes can silently return the same school-wide RSS.
+    feeds = load_feeds_config(Path(__file__).parents[1] / "feeds.yaml").feeds
+    by_team = {feed.name: feed.url for feed in feeds if feed.name.startswith("BMCU ")}
+    codes = {
+        "Volleyball": "wvball",
+        "Men's Cross Country": "mcross",
+        "Women's Cross Country": "wcross",
+        "Men's Bowling": "mbowl",
+        "Women's Bowling": "wbowl",
+        "Men's Golf": "mgolf",
+        "Women's Golf": "wgolf",
+        "Men's Tennis": "mten",
+        "Women's Tennis": "wten",
+        "Bass Fishing": "bass_fishing",
+        "Powerlifting": "powerlift",
+    }
+    assert len(by_team) == len(set(by_team.values())) == 21
+    for team, code in codes.items():
+        assert by_team[f"BMCU {team}"] == f"https://bmcusports.com/rss.aspx?path={code}"
 
 
 def test_legacy_config_remains_valid_and_category_names_are_deduplicated():

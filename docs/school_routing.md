@@ -1,6 +1,8 @@
 # School and college archive routing
 
-Every configured feed previously published only to `Sports`. AI-generated tags do not place a post in a WordPress category archive. All 253 feeds now retain `Sports` and explicitly add `College` plus their school; the community-college feeds also add `Juco News`.
+Every configured feed previously published only to `Sports`. AI-generated tags do not place a post in a WordPress category archive. All 256 feeds use `Sports`, `College` and the school category. Community colleges also use `Juco News`.
+
+Blue Mountain lists separate men’s and women’s feeds for bowling, golf and tennis. Select the specific team by name for a manual run. When updating a team feed, check the school’s schedule or story archive for its `path` value. An unknown value can return the general athletics feed with a successful response. Compare recent article links with the team archive before deploying a change.
 
 The client still accepts the legacy single `category_id`. The RSS runner now resolves all configured category names and sends their IDs together. A category lookup failure stops that article from publishing with incomplete routing. Existing WordPress categories are reused by slug; missing categories are created through the existing client behavior.
 
